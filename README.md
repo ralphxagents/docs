@@ -10,7 +10,7 @@
 | --- | --- |
 | Project | RalphX |
 | Ticker | **$RALPH** |
-| Launch time | **15:00 UTC** |
+| Launch time | **14:30 UTC** |
 | Launch date | **January 1, 2027** |
 | Launchpad | [Xeno](https://xeno.cash/) · [@XenoDotCash](https://x.com/XenoDotCash) |
 | Network | [X Layer](https://x.com/XLayerOfficial) · Chain ID 196 |
