@@ -10,6 +10,7 @@
 | --- | --- |
 | Project | RalphX |
 | Ticker | **$RALPH** |
+| Contract address | `0x68e66274412b88eaab2aa394f2b7f9562b2aaf1c` |
 | Launch time | **14:30 UTC** |
 | Launch date | **January 1, 2027** |
 | Launchpad | [Xeno](https://xeno.cash/) · [@XenoDotCash](https://x.com/XenoDotCash) |
