@@ -1,5 +1,7 @@
 # RalphX Documentation
 
+**Ticker** · `$RALPHX`
+
 **Read-only agents for X Layer with verifiable permission records**
 
 [Website](https://ralphxagents.com/) · [Agent Desk](https://ralphxagents.com/app/) · [Verify a record](https://ralphxagents.com/#verify) · [Project updates](https://x.com/RalphXagents)
