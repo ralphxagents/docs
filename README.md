@@ -1,6 +1,6 @@
 # RalphX Documentation
 
-**Ticker** · `$RALPHX`
+**Ticker** · `$RALPHA`
 
 **Read-only agents for X Layer with verifiable permission records**
 
