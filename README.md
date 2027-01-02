@@ -1,14 +1,14 @@
 # RalphX Documentation
 
-**Ticker** · `$RALPHA`
+**Ticker** · `$RALPHX`
 
-**Read-only agents for X Layer with verifiable permission records**
+**Read-only agents for Base with verifiable permission records**
 
 [Website](https://ralphxagents.com/) · [Agent Desk](https://ralphxagents.com/app/) · [Verify a record](https://ralphxagents.com/#verify) · [Project updates](https://x.com/RalphXagents)
 
 ## Start here
 
-RalphX helps you inspect X Layer blocks, watch outgoing wallet activity and check the history of permissions you granted to a Block Reader. You can use these tools with public data. No wallet connection or private key is required.
+RalphX helps you inspect blocks, watch outgoing wallet activity and check the history of permissions you granted to a Block Reader. You can use these tools with public data. No wallet connection or private key is required.
 
 | I want to… | Open | What to look for |
 | --- | --- | --- |
@@ -48,7 +48,7 @@ The network may advance while the report is generated. Compare the report with t
 
 Open [Agent Desk](https://ralphxagents.com/app/) in the browser profile you plan to use later.
 
-1. Enter a public X Layer wallet address.
+1. Enter a public chain 196 wallet address.
 2. Choose a monitoring period and a threshold in OKB.
 3. Start the monitor. The server worker can continue checking the address after you close the tab.
 4. Return in the same browser profile. Use **Alerts only** to review transfers that triggered your threshold.
