@@ -4,20 +4,6 @@
 
 [Website](https://ralphxagents.com/) · [Agent Desk](https://ralphxagents.com/app/) · [Verify a record](https://ralphxagents.com/#verify) · [Project updates](https://x.com/RalphXagents)
 
-## $RALPH launch
-
-| Detail | Schedule |
-| --- | --- |
-| Project | RalphX |
-| Ticker | **$RALPH** |
-| Contract address | `0x68e66274412b88eaab2aa394f2b7f9562b2aaf1c` |
-| Launch time | **14:30 UTC** |
-| Launch date | **January 1, 2027** |
-| Launchpad | [Xeno](https://xeno.cash/) · [@XenoDotCash](https://x.com/XenoDotCash) |
-| Network | [X Layer](https://x.com/XLayerOfficial) · Chain ID 196 |
-
-Check [RalphX announcements](https://x.com/RalphXagents) for the official listing link. The Xeno link above opens the launchpad homepage.
-
 ## Start here
 
 RalphX helps you inspect X Layer blocks, watch outgoing wallet activity and check the history of permissions you granted to a Block Reader. You can use these tools with public data. No wallet connection or private key is required.
